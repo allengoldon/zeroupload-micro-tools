@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cron Expression Parser, Plain-English Explainer &amp; Next-Run Simulator | ZeroUpload Tools</title>
+  <meta name="description" content="Validate 5-field cron schedules for Linux crontab, GitHub Actions, and Cloudflare Workers. Preview human-readable rules and the next 10 UTC or local runs.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zeroupload-tools.pages.dev/tools/cron-expression-builder/">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cron Expression Parser, Plain-English Explainer &amp; Next-Run Simulator | ZeroUpload Tools">
+  <meta property="og:description" content="Validate 5-field cron schedules for Linux crontab, GitHub Actions, and Cloudflare Workers. Preview human-readable rules and the next 10 UTC or local runs.">
+  <meta property="og:url" content="https://zeroupload-tools.pages.dev/tools/cron-expression-builder/">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cron Expression Parser, Plain-English Explainer & Next-Run Simulator","url":"https://zeroupload-tools.pages.dev/tools/cron-expression-builder/","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Validate 5-field cron schedules for Linux crontab, GitHub Actions, and Cloudflare Workers. Preview human-readable rules and the next 10 UTC or local runs."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are Day-of-Month and Day-of-Week combined?","acceptedAnswer":{"@type":"Answer","text":"Following standard Vixie cron semantics, when both Day-of-Month and Day-of-Week are restricted (neither is *), a date matches if either condition is true."}},{"@type":"Question","name":"Does this work for GitHub Actions and Cloudflare Cron Triggers?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both GitHub Actions schedule workflows and Cloudflare Workers Cron Triggers use standard 5-field POSIX UTC cron syntax."}}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../../index.html" class="brand">
+        <span>ZeroUpload Tools</span>
+        <span class="brand-badge">ZERO UPLOAD</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html" class="">All Tools</a>
+<a href="../../tools/json-formatter-diff-csv/index.html" class="">JSON/CSV</a>
+<a href="../../tools/cron-expression-builder/index.html" class="active">Cron</a>
+<a href="../../tools/regex-tester-extractor/index.html" class="">Regex</a>
+<a href="../../tools/image-compressor-exif-stripper/index.html" class="">Image/EXIF</a>
+<a href="../../tools/zero-upload-pdf-toolkit/index.html" class="">PDF</a>
+<a href="../../tools/dev-units-jwt-timestamp/index.html" class="">Units/JWT</a>
+<a href="../../privacy/index.html" class="">Privacy</a>
+        <button type="button" id="zu-theme-toggle" class="btn btn-sm" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero">
+  <span class="pill">DevOps</span>
+  <h1 style="margin-top:8px;">Cron Expression Parser, Plain-English Explainer &amp; Next-Run Simulator</h1>
+  <p>Decode cryptic 5-field cron schedules into plain English and verify exact upcoming UTC or local execution timestamps before deploying.</p>
+  <div class="privacy-banner">
+    <span><strong>Zero Server Uploads:</strong> 100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device.</span>
+    <a href="../../index.html" class="btn btn-sm">All 6 Suites</a>
+  </div>
+</section>
+
+<section data-suite-mount="cron" aria-label="Cron Builder &amp; Simulator interactive workbench"></section>
+
+<div class="ad-slot hidden-unconfigured" data-ad-slot="tool-cron" data-ad-pub=""></div>
+<section class="card">
+  <h2>5-Field Cron Syntax &amp; Platform Compatibility</h2>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead><tr><th>Token / Preset</th><th>Meaning / Spec</th><th>Engineering Notes</th></tr></thead>
+      <tbody><tr><td><code>Minute</code></td><td><strong>0 - 59</strong></td><td>Supports *, , , - , /step (e.g. */15 for every 15 min)</td></tr>
+<tr><td><code>Hour</code></td><td><strong>0 - 23</strong></td><td>24-hour clock; 0 is midnight, 13 is 1:00 PM</td></tr>
+<tr><td><code>Day of Month</code></td><td><strong>1 - 31</strong></td><td>If both DOM and DOW are non-*, standard cron matches EITHER</td></tr>
+<tr><td><code>Month</code></td><td><strong>1 - 12 or JAN-DEC</strong></td><td>Case-insensitive 3-letter month aliases supported</td></tr>
+<tr><td><code>Day of Week</code></td><td><strong>0 - 6 or SUN-SAT</strong></td><td>0 and 7 both map to Sunday</td></tr></tbody>
+    </table>
+  </div>
+</section>
+<section class="card">
+  <h2>Frequently Asked Questions</h2>
+  <div style="margin-bottom:12px;">
+  <h3 style="font-size:0.98rem;margin:0 0 4px;">How are Day-of-Month and Day-of-Week combined?</h3>
+  <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Following standard Vixie cron semantics, when both Day-of-Month and Day-of-Week are restricted (neither is *), a date matches if either condition is true.</p>
+</div>
+<div style="margin-bottom:12px;">
+  <h3 style="font-size:0.98rem;margin:0 0 4px;">Does this work for GitHub Actions and Cloudflare Cron Triggers?</h3>
+  <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Yes. Both GitHub Actions schedule workflows and Cloudflare Workers Cron Triggers use standard 5-field POSIX UTC cron syntax.</p>
+</div>
+</section>
+<section class="card" aria-label="Recommended developer partners">
+  <h2 style="font-size:1.1rem;margin-bottom:4px;">Recommended Privacy &amp; Cloud Developer Stack</h2>
+  <p style="margin:0 0 10px;color:var(--text-muted);font-size:0.8rem;">Partner Disclosure: Some recommended developer tools below use affiliate links. If you subscribe through them, we may earn a 20%–30% referral commission at zero extra cost to you.</p>
+  <div class="affiliate-grid">
+    <article class="affiliate-card">
+  <div>
+    <span class="pill">Zero-Cost Edge Hosting</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">Cloudflare Pages &amp; Workers</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Deploy static apps and scheduled Cron Workers globally with unlimited free bandwidth.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">Partner / Developer Stack</span>
+    <a href="https://pages.cloudflare.com/" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Explore Partner</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Developer Infrastructure</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">DigitalOcean Cloud</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Spin up predictable Linux droplets for your cron jobs, APIs, and Postgres databases.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">20%–25% / $200 credit partner</span>
+    <a href="https://www.digitalocean.com/?refcode=YOUR_REF_CODE" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Explore Partner</a>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="card">
+  <h2 style="font-size:1.05rem;">Explore More Zero-Upload Tools</h2>
+  <div class="toolbar"><a href="../json-formatter-diff-csv/index.html" class="btn btn-sm">JSON &amp; CSV Suite</a> <a href="../regex-tester-extractor/index.html" class="btn btn-sm">Regex Tester &amp; Extractor</a> <a href="../image-compressor-exif-stripper/index.html" class="btn btn-sm">Image &amp; EXIF Suite</a> <a href="../zero-upload-pdf-toolkit/index.html" class="btn btn-sm">Zero-Upload PDF Toolkit</a> <a href="../dev-units-jwt-timestamp/index.html" class="btn btn-sm">Units, JWT &amp; Time Suite</a></div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <strong>ZeroUpload Tools</strong> &middot; 100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device.
+      </div>
+      <div class="nav-links">
+        <a href="../../privacy/index.html">Privacy Policy</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        <span>&copy; 2026 ZeroUpload Tools</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/tools-core.js" defer></script>
+  <script src="../../assets/browser-tools.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>

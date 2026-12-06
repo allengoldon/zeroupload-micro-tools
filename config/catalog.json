@@ -1,0 +1,216 @@
+{
+  "site": {
+    "brand": "ZeroUpload Tools",
+    "tagline": "Instant, Privacy-First Browser Micro-Tools. Zero Server Uploads.",
+    "base_url": "https://zeroupload-tools.pages.dev",
+    "adsense_publisher_id": "",
+    "affiliate_disclosure": "Partner Disclosure: Some recommended developer tools below use affiliate links. If you subscribe through them, we may earn a 20%–30% referral commission at zero extra cost to you.",
+    "privacy_pledge": "100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device."
+  },
+  "affiliates": [
+    {
+      "id": "cloudflare-pages",
+      "name": "Cloudflare Pages & Workers",
+      "category": "Zero-Cost Edge Hosting",
+      "commission_note": "Partner / Developer Stack",
+      "pitch": "Deploy static apps and scheduled Cron Workers globally with unlimited free bandwidth.",
+      "url": "https://pages.cloudflare.com/",
+      "suites": ["cron", "json", "units"]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean Cloud",
+      "category": "Developer Infrastructure",
+      "commission_note": "20%–25% / $200 credit partner",
+      "pitch": "Spin up predictable Linux droplets for your cron jobs, APIs, and Postgres databases.",
+      "url": "https://www.digitalocean.com/?refcode=YOUR_REF_CODE",
+      "suites": ["cron", "regex", "json"]
+    },
+    {
+      "id": "1password-dev",
+      "name": "1Password Developer",
+      "category": "Secrets & Token Security",
+      "commission_note": "25% SaaS affiliate tier",
+      "pitch": "Keep API keys, JWT signing secrets, and SSH keys out of plaintext .env files.",
+      "url": "https://1password.com/developers/?ref=YOUR_REF_CODE",
+      "suites": ["units", "regex", "pdf"]
+    },
+    {
+      "id": "proton-drive",
+      "name": "Proton Encrypted Workspace",
+      "category": "Privacy & Document Vault",
+      "commission_note": "30% recurring partner commission",
+      "pitch": "End-to-end encrypted storage for sensitive PDFs, contracts, and client assets.",
+      "url": "https://proton.me/?ref=YOUR_REF_CODE",
+      "suites": ["pdf", "image"]
+    },
+    {
+      "id": "cloudinary-opt",
+      "name": "ShortPixel / Image CDN",
+      "category": "Automated Media Pipeline",
+      "commission_note": "30% recurring affiliate",
+      "pitch": "Need automated bulk image optimization via API for 10,000+ e-commerce assets?",
+      "url": "https://shortpixel.com/?ref=YOUR_REF_CODE",
+      "suites": ["image"]
+    }
+  ],
+  "suites": [
+    {
+      "id": "json",
+      "slug": "json-formatter-diff-csv",
+      "short_name": "JSON & CSV Suite",
+      "title": "Zero-Upload JSON Formatter, Path Query, Diff & JSON-to-CSV Converter",
+      "meta_description": "Format, validate, minify, diff, query with JSONPath, and convert JSON to RFC-4180 CSV 100% locally in your browser without uploading sensitive payloads.",
+      "badge": "Data & API",
+      "intro": "Inspect API responses, compare config diffs, extract nested arrays with JSONPath, and convert JSON arrays to clean Excel-ready CSV entirely in browser memory.",
+      "reference_title": "JSON & CSV Engineering Reference",
+      "reference_rows": [
+        ["JSONPath Root", "$", "Selects the root document object or array"],
+        ["Wildcard Map", "$.items[*].price", "Extracts price field across every item in items[]"],
+        ["RFC-4180 Quote", "\"a,b\" -> \"\"\"a,b\"\"\"", "Escapes embedded commas, quotes, and newlines safely"],
+        ["UTF-8 BOM", "\\uFEFF", "Preserves non-ASCII characters when opening CSV in Excel"]
+      ],
+      "faqs": [
+        {
+          "q": "Is my JSON payload sent to any backend server?",
+          "a": "No. Parsing, diffing, path querying, and CSV conversion run synchronously inside your browser JavaScript engine with zero network requests."
+        },
+        {
+          "q": "How does JSON-to-CSV handle nested objects?",
+          "a": "Nested plain objects are flattened using dot-notation column headers (for example user.email), while nested arrays are serialized cleanly as RFC-4180 escaped cells."
+        }
+      ]
+    },
+    {
+      "id": "cron",
+      "slug": "cron-expression-builder",
+      "short_name": "Cron Builder & Simulator",
+      "title": "Cron Expression Parser, Plain-English Explainer & Next-Run Simulator",
+      "meta_description": "Validate 5-field cron schedules for Linux crontab, GitHub Actions, and Cloudflare Workers. Preview human-readable rules and the next 10 UTC or local runs.",
+      "badge": "DevOps",
+      "intro": "Decode cryptic 5-field cron schedules into plain English and verify exact upcoming UTC or local execution timestamps before deploying.",
+      "reference_title": "5-Field Cron Syntax & Platform Compatibility",
+      "reference_rows": [
+        ["Minute", "0 - 59", "Supports *, , , - , /step (e.g. */15 for every 15 min)"],
+        ["Hour", "0 - 23", "24-hour clock; 0 is midnight, 13 is 1:00 PM"],
+        ["Day of Month", "1 - 31", "If both DOM and DOW are non-*, standard cron matches EITHER"],
+        ["Month", "1 - 12 or JAN-DEC", "Case-insensitive 3-letter month aliases supported"],
+        ["Day of Week", "0 - 6 or SUN-SAT", "0 and 7 both map to Sunday"]
+      ],
+      "faqs": [
+        {
+          "q": "How are Day-of-Month and Day-of-Week combined?",
+          "a": "Following standard Vixie cron semantics, when both Day-of-Month and Day-of-Week are restricted (neither is *), a date matches if either condition is true."
+        },
+        {
+          "q": "Does this work for GitHub Actions and Cloudflare Cron Triggers?",
+          "a": "Yes. Both GitHub Actions schedule workflows and Cloudflare Workers Cron Triggers use standard 5-field POSIX UTC cron syntax."
+        }
+      ]
+    },
+    {
+      "id": "regex",
+      "slug": "regex-tester-extractor",
+      "short_name": "Regex Tester & Extractor",
+      "title": "Browser Regex Tester, Capture Group Extractor & Replace Sandbox",
+      "meta_description": "Test regular expressions offline with live match highlighting, numbered and named capture groups, find-and-replace preview, and JS/Python/Go snippets.",
+      "badge": "Text & Logs",
+      "intro": "Debug regular expressions against log lines, structured IDs, and validation inputs locally with zero-length match protection and instant code snippets.",
+      "reference_title": "Quick Regex Token Cheat-Sheet",
+      "reference_rows": [
+        ["\\d / \\w / \\s", "Digit, word char, whitespace", "Use uppercase (\\D, \\W, \\S) for negated classes"],
+        ["(?<name>...)", "Named capture group", "Extract structured fields without fragile numeric indexes"],
+        ["(?:...)", "Non-capturing group", "Group alternation without polluting capture group arrays"],
+        ["*? / +?", "Lazy quantifiers", "Match the shortest possible substring instead of greedy span"]
+      ],
+      "faqs": [
+        {
+          "q": "Why does the tester guard against zero-length matches?",
+          "a": "Patterns like a* can match empty strings repeatedly and freeze naive loops. This engine advances lastIndex safely and caps output at 2,000 matches."
+        },
+        {
+          "q": "Can I test confidential production logs safely?",
+          "a": "Yes. All matching and replacement runs inside your browser tab without transmitting log samples anywhere."
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "slug": "image-compressor-exif-stripper",
+      "short_name": "Image & EXIF Suite",
+      "title": "Zero-Upload Image Compressor, Resizer, WebP Converter & EXIF Stripper",
+      "meta_description": "Compress JPEG, PNG, and WebP images, resize by aspect ratio, and strip hidden GPS/EXIF camera metadata 100% locally using HTML5 Canvas.",
+      "badge": "Media & Privacy",
+      "intro": "Shrink web images, convert to modern WebP, and scrub embedded GPS/EXIF metadata by re-encoding directly in local HTML5 Canvas memory.",
+      "reference_title": "Web Image Format & Compression Guide",
+      "reference_rows": [
+        ["WebP (0.80)", "Best web default", "25%–35% smaller than JPEG with transparency support"],
+        ["JPEG (0.75-0.85)", "Photos & heroes", "Lossy DCT compression; re-encoding strips EXIF/GPS tags"],
+        ["PNG (Lossless)", "UI & screenshots", "Crisp text and sharp edges without compression artifacts"],
+        ["300 DPI Print", "px / 300 = inches", "Use the built-in pixel-to-print calculator before exporting"]
+      ],
+      "faqs": [
+        {
+          "q": "How does Canvas re-encoding remove EXIF and GPS metadata?",
+          "a": "Decoding pixels onto an HTML5 Canvas and exporting a fresh image blob discards all original file headers, camera serials, timestamps, and GPS coordinates."
+        },
+        {
+          "q": "Are my photos uploaded to a compression API?",
+          "a": "Never. Everything happens inside your local browser GPU/Canvas pipeline and works even with Wi-Fi turned off."
+        }
+      ]
+    },
+    {
+      "id": "pdf",
+      "slug": "zero-upload-pdf-toolkit",
+      "short_name": "Zero-Upload PDF Toolkit",
+      "title": "Zero-Upload Images-to-PDF Builder, Text-to-PDF & Local PDF Inspector",
+      "meta_description": "Build multi-page A4/Letter PDFs from local images or text notes, and inspect PDF metadata, page count, and embedded links offline with zero server uploads.",
+      "badge": "Documents",
+      "intro": "Generate clean multi-page PDFs from local photos or plain text, and audit incoming PDF files for hidden metadata, encryption, and embedded links offline.",
+      "reference_title": "Standard PDF Page Dimensions (Points · 72 pt/inch)",
+      "reference_rows": [
+        ["A4 Portrait", "595 x 842 pt", "210 x 297 mm international standard document size"],
+        ["US Letter", "612 x 792 pt", "8.5 x 11 inches North American standard"],
+        ["Fit to Image", "Image + margin", "Preserves exact aspect ratio without white borders"],
+        ["DCTDecode Embed", "JPEG stream", "Embeds compressed frames directly inside PDF 1.4 objects"]
+      ],
+      "faqs": [
+        {
+          "q": "How can a pure browser page generate a real PDF without a server?",
+          "a": "The built-in PDF 1.4 engine writes standard PDF catalog, page tree, Helvetica or JPEG XObject streams, and byte-exact xref tables directly as a downloadable Uint8Array Blob."
+        },
+        {
+          "q": "What can the Local PDF Inspector detect?",
+          "a": "It reads local bytes to report PDF version, page count, encryption flags, document Info metadata (Author, Creator, Producer), and external URLs present in uncompressed streams."
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "slug": "dev-units-jwt-timestamp",
+      "short_name": "Units, JWT & Time Suite",
+      "title": "Developer Unit Converter, Unix Timestamp, UTF-8 Base64 & Local JWT Decoder",
+      "meta_description": "Convert decimal vs binary storage units (GB vs GiB), Unix timestamps, UTF-8 Base64, SHA-256 hashes, UUID v4, and decode JWT payloads safely offline.",
+      "badge": "Developer Core",
+      "intro": "Inspect JWT claims without pasting auth tokens onto third-party servers, convert GB vs GiB bandwidth math, and generate SHA-256 hashes locally.",
+      "reference_title": "Decimal (SI) vs Binary (IEC) Storage Units",
+      "reference_rows": [
+        ["1 KB vs 1 KiB", "1,000 B vs 1,024 B", "Cloud billing uses decimal; OS memory uses binary"],
+        ["1 GB vs 1 GiB", "10^9 B vs 2^30 B", "~7.37% difference at gigabyte scale"],
+        ["100 Mbps Link", "12.5 MB/s max", "Theoretical throughput excluding TCP/TLS framing overhead"],
+        ["Unix Epoch", "Seconds vs Millis", "Values >= 10^12 auto-detected as milliseconds"]
+      ],
+      "faqs": [
+        {
+          "q": "Why should I never paste production JWTs into online decoders?",
+          "a": "Bearer JWTs often grant live session access until expiry. Decoding them purely in local browser memory eliminates server-log exposure."
+        },
+        {
+          "q": "How are SHA-256 and UUID v4 generated?",
+          "a": "Using the browser's native Web Crypto API (crypto.subtle.digest and crypto.randomUUID / crypto.getRandomValues) with zero external libraries."
+        }
+      ]
+    }
+  ]
+}

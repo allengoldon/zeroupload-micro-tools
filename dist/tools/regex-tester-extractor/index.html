@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser Regex Tester, Capture Group Extractor &amp; Replace Sandbox | ZeroUpload Tools</title>
+  <meta name="description" content="Test regular expressions offline with live match highlighting, numbered and named capture groups, find-and-replace preview, and JS/Python/Go snippets.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zeroupload-tools.pages.dev/tools/regex-tester-extractor/">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Browser Regex Tester, Capture Group Extractor &amp; Replace Sandbox | ZeroUpload Tools">
+  <meta property="og:description" content="Test regular expressions offline with live match highlighting, numbered and named capture groups, find-and-replace preview, and JS/Python/Go snippets.">
+  <meta property="og:url" content="https://zeroupload-tools.pages.dev/tools/regex-tester-extractor/">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Browser Regex Tester, Capture Group Extractor & Replace Sandbox","url":"https://zeroupload-tools.pages.dev/tools/regex-tester-extractor/","applicationCategory":"DeveloperApplication","operatingSystem":"Any (Browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Test regular expressions offline with live match highlighting, numbered and named capture groups, find-and-replace preview, and JS/Python/Go snippets."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does the tester guard against zero-length matches?","acceptedAnswer":{"@type":"Answer","text":"Patterns like a* can match empty strings repeatedly and freeze naive loops. This engine advances lastIndex safely and caps output at 2,000 matches."}},{"@type":"Question","name":"Can I test confidential production logs safely?","acceptedAnswer":{"@type":"Answer","text":"Yes. All matching and replacement runs inside your browser tab without transmitting log samples anywhere."}}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../../index.html" class="brand">
+        <span>ZeroUpload Tools</span>
+        <span class="brand-badge">ZERO UPLOAD</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../index.html" class="">All Tools</a>
+<a href="../../tools/json-formatter-diff-csv/index.html" class="">JSON/CSV</a>
+<a href="../../tools/cron-expression-builder/index.html" class="">Cron</a>
+<a href="../../tools/regex-tester-extractor/index.html" class="active">Regex</a>
+<a href="../../tools/image-compressor-exif-stripper/index.html" class="">Image/EXIF</a>
+<a href="../../tools/zero-upload-pdf-toolkit/index.html" class="">PDF</a>
+<a href="../../tools/dev-units-jwt-timestamp/index.html" class="">Units/JWT</a>
+<a href="../../privacy/index.html" class="">Privacy</a>
+        <button type="button" id="zu-theme-toggle" class="btn btn-sm" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero">
+  <span class="pill">Text &amp; Logs</span>
+  <h1 style="margin-top:8px;">Browser Regex Tester, Capture Group Extractor &amp; Replace Sandbox</h1>
+  <p>Debug regular expressions against log lines, structured IDs, and validation inputs locally with zero-length match protection and instant code snippets.</p>
+  <div class="privacy-banner">
+    <span><strong>Zero Server Uploads:</strong> 100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device.</span>
+    <a href="../../index.html" class="btn btn-sm">All 6 Suites</a>
+  </div>
+</section>
+
+<section data-suite-mount="regex" aria-label="Regex Tester &amp; Extractor interactive workbench"></section>
+
+<div class="ad-slot hidden-unconfigured" data-ad-slot="tool-regex" data-ad-pub=""></div>
+<section class="card">
+  <h2>Quick Regex Token Cheat-Sheet</h2>
+  <div style="overflow-x:auto;">
+    <table>
+      <thead><tr><th>Token / Preset</th><th>Meaning / Spec</th><th>Engineering Notes</th></tr></thead>
+      <tbody><tr><td><code>\d / \w / \s</code></td><td><strong>Digit, word char, whitespace</strong></td><td>Use uppercase (\D, \W, \S) for negated classes</td></tr>
+<tr><td><code>(?&lt;name&gt;...)</code></td><td><strong>Named capture group</strong></td><td>Extract structured fields without fragile numeric indexes</td></tr>
+<tr><td><code>(?:...)</code></td><td><strong>Non-capturing group</strong></td><td>Group alternation without polluting capture group arrays</td></tr>
+<tr><td><code>*? / +?</code></td><td><strong>Lazy quantifiers</strong></td><td>Match the shortest possible substring instead of greedy span</td></tr></tbody>
+    </table>
+  </div>
+</section>
+<section class="card">
+  <h2>Frequently Asked Questions</h2>
+  <div style="margin-bottom:12px;">
+  <h3 style="font-size:0.98rem;margin:0 0 4px;">Why does the tester guard against zero-length matches?</h3>
+  <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Patterns like a* can match empty strings repeatedly and freeze naive loops. This engine advances lastIndex safely and caps output at 2,000 matches.</p>
+</div>
+<div style="margin-bottom:12px;">
+  <h3 style="font-size:0.98rem;margin:0 0 4px;">Can I test confidential production logs safely?</h3>
+  <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">Yes. All matching and replacement runs inside your browser tab without transmitting log samples anywhere.</p>
+</div>
+</section>
+<section class="card" aria-label="Recommended developer partners">
+  <h2 style="font-size:1.1rem;margin-bottom:4px;">Recommended Privacy &amp; Cloud Developer Stack</h2>
+  <p style="margin:0 0 10px;color:var(--text-muted);font-size:0.8rem;">Partner Disclosure: Some recommended developer tools below use affiliate links. If you subscribe through them, we may earn a 20%–30% referral commission at zero extra cost to you.</p>
+  <div class="affiliate-grid">
+    <article class="affiliate-card">
+  <div>
+    <span class="pill">Developer Infrastructure</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">DigitalOcean Cloud</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Spin up predictable Linux droplets for your cron jobs, APIs, and Postgres databases.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">20%–25% / $200 credit partner</span>
+    <a href="https://www.digitalocean.com/?refcode=YOUR_REF_CODE" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Explore Partner</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Secrets &amp; Token Security</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">1Password Developer</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Keep API keys, JWT signing secrets, and SSH keys out of plaintext .env files.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">25% SaaS affiliate tier</span>
+    <a href="https://1password.com/developers/?ref=YOUR_REF_CODE" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Explore Partner</a>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="card">
+  <h2 style="font-size:1.05rem;">Explore More Zero-Upload Tools</h2>
+  <div class="toolbar"><a href="../json-formatter-diff-csv/index.html" class="btn btn-sm">JSON &amp; CSV Suite</a> <a href="../cron-expression-builder/index.html" class="btn btn-sm">Cron Builder &amp; Simulator</a> <a href="../image-compressor-exif-stripper/index.html" class="btn btn-sm">Image &amp; EXIF Suite</a> <a href="../zero-upload-pdf-toolkit/index.html" class="btn btn-sm">Zero-Upload PDF Toolkit</a> <a href="../dev-units-jwt-timestamp/index.html" class="btn btn-sm">Units, JWT &amp; Time Suite</a></div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <strong>ZeroUpload Tools</strong> &middot; 100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device.
+      </div>
+      <div class="nav-links">
+        <a href="../../privacy/index.html">Privacy Policy</a>
+        <a href="../../about/index.html">About</a>
+        <a href="../../contact/index.html">Contact</a>
+        <a href="../../sitemap.xml">Sitemap</a>
+        <span>&copy; 2026 ZeroUpload Tools</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/tools-core.js" defer></script>
+  <script src="../../assets/browser-tools.js" defer></script>
+  <script src="../../assets/app.js" defer></script>
+</body>
+</html>
