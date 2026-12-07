@@ -133,12 +133,12 @@ def render_affiliates_section(site: dict[str, Any], affiliates: list[dict[str, A
   </div>
   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
     <span style="font-size:0.76rem;color:var(--text-muted);">{esc(item["commission_note"])}</span>
-    <a href="{esc(item["url"])}" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Explore Partner</a>
+    <a href="{esc(item["url"])}" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
   </div>
 </article>"""
         )
-    return f"""<section class="card" aria-label="Recommended developer partners">
-  <h2 style="font-size:1.1rem;margin-bottom:4px;">Recommended Privacy &amp; Cloud Developer Stack</h2>
+    return f"""<section class="card" aria-label="DevPulse Labs developer tools and products">
+  <h2 style="font-size:1.1rem;margin-bottom:4px;">DevPulse Labs Developer &amp; AI Automation Stack</h2>
   <p style="margin:0 0 10px;color:var(--text-muted);font-size:0.8rem;">{esc(site["affiliate_disclosure"])}</p>
   <div class="affiliate-grid">
     {''.join(cards)}
@@ -376,7 +376,7 @@ def build_static_info_pages(catalog: dict[str, Any]) -> dict[str, str]:
 <section class="hero">
   <h1>404 — Tool Page Not Found</h1>
   <p>The page you requested does not exist. Jump back to the main zero-upload tools hub.</p>
-  <p style="margin-top:14px;"><a href="/index.html" class="btn btn-primary">Return to All Tools</a></p>
+  <p style="margin-top:14px;"><a href="index.html" class="btn btn-primary">Return to All Tools</a></p>
 </section>
 """
 
@@ -476,7 +476,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     manifest = {
         "name": site["brand"],
         "short_name": "ZeroUpload",
-        "start_url": "/index.html",
+        "start_url": "./index.html",
         "display": "standalone",
         "background_color": "#f8fafc",
         "theme_color": "#0f766e",
@@ -486,6 +486,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    (dist_dir / ".nojekyll").write_text("", encoding="utf-8")
 
     # Checksums manifest
     files_meta = {}

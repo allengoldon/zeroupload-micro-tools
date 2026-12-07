@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZeroUpload Tools — Zero-Upload PDF, Image, JSON, Cron, Regex &amp; Unit Suites</title>
+  <meta name="description" content="Free privacy-first browser utilities: JSON/CSV converter, Cron simulator, Regex extractor, Image EXIF stripper, PDF toolkit, and JWT/Unit suite with zero uploads.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://allengoldon.github.io/zeroupload-micro-tools/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZeroUpload Tools — Zero-Upload PDF, Image, JSON, Cron, Regex &amp; Unit Suites">
+  <meta property="og:description" content="Free privacy-first browser utilities: JSON/CSV converter, Cron simulator, Regex extractor, Image EXIF stripper, PDF toolkit, and JWT/Unit suite with zero uploads.">
+  <meta property="og:url" content="https://allengoldon.github.io/zeroupload-micro-tools/">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZeroUpload Tools","url":"https://allengoldon.github.io/zeroupload-micro-tools","description":"Instant, Privacy-First Browser Micro-Tools. Zero Server Uploads."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">
+        <span>ZeroUpload Tools</span>
+        <span class="brand-badge">ZERO UPLOAD</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active">All Tools</a>
+<a href="tools/json-formatter-diff-csv/index.html" class="">JSON/CSV</a>
+<a href="tools/cron-expression-builder/index.html" class="">Cron</a>
+<a href="tools/regex-tester-extractor/index.html" class="">Regex</a>
+<a href="tools/image-compressor-exif-stripper/index.html" class="">Image/EXIF</a>
+<a href="tools/zero-upload-pdf-toolkit/index.html" class="">PDF</a>
+<a href="tools/dev-units-jwt-timestamp/index.html" class="">Units/JWT</a>
+<a href="privacy/index.html" class="">Privacy</a>
+        <button type="button" id="zu-theme-toggle" class="btn btn-sm" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero">
+  <h1>Privacy-First Browser Micro-Tools Hub</h1>
+  <p>Instant, Privacy-First Browser Micro-Tools. Zero Server Uploads. Switch between all 6 developer and document suites below—everything executes strictly in local browser memory.</p>
+  <div class="privacy-banner">
+    <span><strong>100% Zero-Upload Architecture:</strong> Enforced via <code>connect-src 'none'</code> CSP. Works offline.</span>
+    <a href="privacy/index.html" class="btn btn-sm">Inspect Technical Guarantee</a>
+  </div>
+</section>
+
+<section aria-label="Interactive tool switcher">
+  <div class="suite-tabs" role="tablist">
+    <button type="button" class="suite-tab active" data-suite-tab="json">JSON &amp; CSV Suite</button>
+<button type="button" class="suite-tab" data-suite-tab="cron">Cron Builder &amp; Simulator</button>
+<button type="button" class="suite-tab" data-suite-tab="regex">Regex Tester &amp; Extractor</button>
+<button type="button" class="suite-tab" data-suite-tab="image">Image &amp; EXIF Suite</button>
+<button type="button" class="suite-tab" data-suite-tab="pdf">Zero-Upload PDF Toolkit</button>
+<button type="button" class="suite-tab" data-suite-tab="units">Units, JWT &amp; Time Suite</button>
+  </div>
+  <div data-suite-mount="json"></div>
+</section>
+
+<div class="ad-slot hidden-unconfigured" data-ad-slot="hub-mid" data-ad-pub=""></div>
+
+<section class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+    <h2 style="margin:0;">Dedicated SEO Tool Suites (6 Suites · 15+ Local Utilities)</h2>
+    <input type="text" id="zu-hub-search" class="search-input" placeholder="Filter tools (e.g. JWT, Cron, EXIF, PDF, CSV)...">
+  </div>
+  <div class="grid-3">
+    <article class="card" data-suite-card="json" style="margin-bottom:0;">
+  <span class="pill">Data &amp; API</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">JSON &amp; CSV Suite</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Inspect API responses, compare config diffs, extract nested arrays with JSONPath, and convert JSON arrays to clean Excel-ready CSV entirely in browser memory.</p>
+  <a href="tools/json-formatter-diff-csv/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+<article class="card" data-suite-card="cron" style="margin-bottom:0;">
+  <span class="pill">DevOps</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">Cron Builder &amp; Simulator</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Decode cryptic 5-field cron schedules into plain English and verify exact upcoming UTC or local execution timestamps before deploying.</p>
+  <a href="tools/cron-expression-builder/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+<article class="card" data-suite-card="regex" style="margin-bottom:0;">
+  <span class="pill">Text &amp; Logs</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">Regex Tester &amp; Extractor</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Debug regular expressions against log lines, structured IDs, and validation inputs locally with zero-length match protection and instant code snippets.</p>
+  <a href="tools/regex-tester-extractor/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+<article class="card" data-suite-card="image" style="margin-bottom:0;">
+  <span class="pill">Media &amp; Privacy</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">Image &amp; EXIF Suite</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Shrink web images, convert to modern WebP, and scrub embedded GPS/EXIF metadata by re-encoding directly in local HTML5 Canvas memory.</p>
+  <a href="tools/image-compressor-exif-stripper/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+<article class="card" data-suite-card="pdf" style="margin-bottom:0;">
+  <span class="pill">Documents</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">Zero-Upload PDF Toolkit</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Generate clean multi-page PDFs from local photos or plain text, and audit incoming PDF files for hidden metadata, encryption, and embedded links offline.</p>
+  <a href="tools/zero-upload-pdf-toolkit/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+<article class="card" data-suite-card="units" style="margin-bottom:0;">
+  <span class="pill">Developer Core</span>
+  <h3 style="margin:10px 0 6px;font-size:1.05rem;">Units, JWT &amp; Time Suite</h3>
+  <p style="margin:0 0 12px;color:var(--text-muted);font-size:0.88rem;">Inspect JWT claims without pasting auth tokens onto third-party servers, convert GB vs GiB bandwidth math, and generate SHA-256 hashes locally.</p>
+  <a href="tools/dev-units-jwt-timestamp/index.html" class="btn btn-sm btn-primary">Open Dedicated Page</a>
+</article>
+  </div>
+</section>
+
+<section class="card" aria-label="DevPulse Labs developer tools and products">
+  <h2 style="font-size:1.1rem;margin-bottom:4px;">DevPulse Labs Developer &amp; AI Automation Stack</h2>
+  <p style="margin:0 0 10px;color:var(--text-muted);font-size:0.8rem;">Ecosystem Note: Featured automation Actors, MCP servers, and partner web suites below are built and maintained by DevPulse Labs. Apify Actors offer transparent pay-per-event pricing with a free tier to test.</p>
+  <div class="affiliate-grid">
+    <article class="affiliate-card">
+  <div>
+    <span class="pill">Apify Actor · API DevOps</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">API Changelog &amp; Breaking Monitor</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Monitor OpenAPI specs, GitHub releases, and SDK changelogs for breaking changes with automated JSON diff alerts.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">Pay-Per-Event · Free tier</span>
+    <a href="https://apify.com/devpulse_labs/api-changelog-breaking-monitor" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Apify Actor · MCP Server</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">R&amp;D Topic Radar MCP</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Track emerging engineering topics, research papers, and GitHub signals directly from MCP-compatible AI agents.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">Pay-Per-Event · AI Agent Ready</span>
+    <a href="https://apify.com/devpulse_labs/rd-topic-radar-mcp" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Apify Actor · Procurement Data</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">Global Tender Radar MCP</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Discover and filter public government and enterprise RFPs globally with structured JSON and CSV exports.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">Pay-Per-Event · JSON / CSV</span>
+    <a href="https://apify.com/devpulse_labs/global-tender-radar-mcp" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Open-Source MCP · Technical SEO</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">AI Site SEO &amp; llms.txt Audit MCP</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Audit robots.txt, sitemap.xml, JSON-LD schema, canonical links, and llms.txt readiness for AI search.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">Open Source · GitHub</span>
+    <a href="https://github.com/allengoldon/ai-site-seo-llms-audit-mcp" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
+  </div>
+</article><article class="affiliate-card">
+  <div>
+    <span class="pill">Zero-Upload Web Suite</span>
+    <h3 style="margin:8px 0 4px;font-size:1rem;">JP &amp; DE Freelance Tax &amp; Invoice Tools</h3>
+    <p style="margin:0;color:var(--text-muted);font-size:0.86rem;">Zero-upload Japanese Qualified Invoice (Tekikaku) &amp; German Kleinunternehmer tax calculators and PDF utilities.</p>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+    <span style="font-size:0.76rem;color:var(--text-muted);">100% Free · Browser-Only</span>
+    <a href="https://allengoldon.github.io/jp-de-freelance-tools/" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-sm">Open Tool</a>
+  </div>
+</article>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <strong>ZeroUpload Tools</strong> &middot; 100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device.
+      </div>
+      <div class="nav-links">
+        <a href="privacy/index.html">Privacy Policy</a>
+        <a href="about/index.html">About</a>
+        <a href="contact/index.html">Contact</a>
+        <a href="sitemap.xml">Sitemap</a>
+        <span>&copy; 2026 ZeroUpload Tools</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/tools-core.js" defer></script>
+  <script src="assets/browser-tools.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

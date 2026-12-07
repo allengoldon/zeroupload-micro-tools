@@ -2,56 +2,56 @@
   "site": {
     "brand": "ZeroUpload Tools",
     "tagline": "Instant, Privacy-First Browser Micro-Tools. Zero Server Uploads.",
-    "base_url": "https://zeroupload-tools.pages.dev",
+    "base_url": "https://allengoldon.github.io/zeroupload-micro-tools",
     "adsense_publisher_id": "",
-    "affiliate_disclosure": "Partner Disclosure: Some recommended developer tools below use affiliate links. If you subscribe through them, we may earn a 20%–30% referral commission at zero extra cost to you.",
+    "affiliate_disclosure": "Ecosystem Note: Featured automation Actors, MCP servers, and partner web suites below are built and maintained by DevPulse Labs. Apify Actors offer transparent pay-per-event pricing with a free tier to test.",
     "privacy_pledge": "100% client-side execution in your browser memory. Files, JSON payloads, JWT tokens, and images never leave your device."
   },
   "affiliates": [
     {
-      "id": "cloudflare-pages",
-      "name": "Cloudflare Pages & Workers",
-      "category": "Zero-Cost Edge Hosting",
-      "commission_note": "Partner / Developer Stack",
-      "pitch": "Deploy static apps and scheduled Cron Workers globally with unlimited free bandwidth.",
-      "url": "https://pages.cloudflare.com/",
-      "suites": ["cron", "json", "units"]
+      "id": "api-changelog-breaking-monitor",
+      "name": "API Changelog & Breaking Monitor",
+      "category": "Apify Actor · API DevOps",
+      "commission_note": "Pay-Per-Event · Free tier",
+      "pitch": "Monitor OpenAPI specs, GitHub releases, and SDK changelogs for breaking changes with automated JSON diff alerts.",
+      "url": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+      "suites": ["json", "cron", "regex", "units"]
     },
     {
-      "id": "digitalocean",
-      "name": "DigitalOcean Cloud",
-      "category": "Developer Infrastructure",
-      "commission_note": "20%–25% / $200 credit partner",
-      "pitch": "Spin up predictable Linux droplets for your cron jobs, APIs, and Postgres databases.",
-      "url": "https://www.digitalocean.com/?refcode=YOUR_REF_CODE",
-      "suites": ["cron", "regex", "json"]
+      "id": "rd-topic-radar-mcp",
+      "name": "R&D Topic Radar MCP",
+      "category": "Apify Actor · MCP Server",
+      "commission_note": "Pay-Per-Event · AI Agent Ready",
+      "pitch": "Track emerging engineering topics, research papers, and GitHub signals directly from MCP-compatible AI agents.",
+      "url": "https://apify.com/devpulse_labs/rd-topic-radar-mcp",
+      "suites": ["json", "cron", "regex"]
     },
     {
-      "id": "1password-dev",
-      "name": "1Password Developer",
-      "category": "Secrets & Token Security",
-      "commission_note": "25% SaaS affiliate tier",
-      "pitch": "Keep API keys, JWT signing secrets, and SSH keys out of plaintext .env files.",
-      "url": "https://1password.com/developers/?ref=YOUR_REF_CODE",
-      "suites": ["units", "regex", "pdf"]
+      "id": "global-tender-radar-mcp",
+      "name": "Global Tender Radar MCP",
+      "category": "Apify Actor · Procurement Data",
+      "commission_note": "Pay-Per-Event · JSON / CSV",
+      "pitch": "Discover and filter public government and enterprise RFPs globally with structured JSON and CSV exports.",
+      "url": "https://apify.com/devpulse_labs/global-tender-radar-mcp",
+      "suites": ["json", "pdf", "units"]
     },
     {
-      "id": "proton-drive",
-      "name": "Proton Encrypted Workspace",
-      "category": "Privacy & Document Vault",
-      "commission_note": "30% recurring partner commission",
-      "pitch": "End-to-end encrypted storage for sensitive PDFs, contracts, and client assets.",
-      "url": "https://proton.me/?ref=YOUR_REF_CODE",
-      "suites": ["pdf", "image"]
+      "id": "ai-site-seo-llms-audit-mcp",
+      "name": "AI Site SEO & llms.txt Audit MCP",
+      "category": "Open-Source MCP · Technical SEO",
+      "commission_note": "Open Source · GitHub",
+      "pitch": "Audit robots.txt, sitemap.xml, JSON-LD schema, canonical links, and llms.txt readiness for AI search.",
+      "url": "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp",
+      "suites": ["json", "regex", "image", "units"]
     },
     {
-      "id": "cloudinary-opt",
-      "name": "ShortPixel / Image CDN",
-      "category": "Automated Media Pipeline",
-      "commission_note": "30% recurring affiliate",
-      "pitch": "Need automated bulk image optimization via API for 10,000+ e-commerce assets?",
-      "url": "https://shortpixel.com/?ref=YOUR_REF_CODE",
-      "suites": ["image"]
+      "id": "jp-de-freelance-tools",
+      "name": "JP & DE Freelance Tax & Invoice Tools",
+      "category": "Zero-Upload Web Suite",
+      "commission_note": "100% Free · Browser-Only",
+      "pitch": "Zero-upload Japanese Qualified Invoice (Tekikaku) & German Kleinunternehmer tax calculators and PDF utilities.",
+      "url": "https://allengoldon.github.io/jp-de-freelance-tools/",
+      "suites": ["pdf", "image", "units"]
     }
   ],
   "suites": [

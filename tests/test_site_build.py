@@ -90,8 +90,15 @@ class TestPrivacyMicroToolsHub(unittest.TestCase):
             "privacy/index.html",
             "about/index.html",
             "contact/index.html",
+            ".nojekyll",
         ):
             self.assertTrue((dist / required).is_file(), msg=f"Missing built file: {required}")
+
+        catalog_raw = (PROJECT_ROOT / "config" / "catalog.json").read_text(encoding="utf-8")
+        self.assertNotIn("YOUR_REF_CODE", catalog_raw)
+
+        manifest_data = json.loads((dist / "manifest.webmanifest").read_text(encoding="utf-8"))
+        self.assertFalse(str(manifest_data["start_url"]).startswith("/"))
 
         headers_txt = (dist / "_headers").read_text(encoding="utf-8")
         self.assertIn("connect-src 'none'", headers_txt)
@@ -104,6 +111,7 @@ class TestPrivacyMicroToolsHub(unittest.TestCase):
 
         for html_path in html_files:
             content = html_path.read_text(encoding="utf-8")
+            self.assertNotIn("YOUR_REF_CODE", content, msg=f"Placeholder found in {html_path}")
             title_m = re.search(r"<title>(.*?)</title>", content)
             self.assertIsNotNone(title_m, msg=f"Missing <title> in {html_path}")
             self.assertNotIn(title_m.group(1), titles, msg=f"Duplicate title in {html_path}")
@@ -121,16 +129,27 @@ class TestPrivacyMicroToolsHub(unittest.TestCase):
                 parsed_ld = json.loads(ld_raw)
                 self.assertIn("@context", parsed_ld)
 
-            # Verify local href/src relative paths resolve on disk
+            # Verify all local href/src paths are relative (no leading '/') and resolve on disk
             for ref in re.findall(r'(?:href|src)="([^"#?]+)"', content):
-                if ref.startswith("http://") or ref.startswith("https://") or ref.startswith("/"):
+                if ref.startswith("http://") or ref.startswith("https://"):
                     continue
+                self.assertFalse(ref.startswith("/"), msg=f"Non-relative root path {ref} in {html_path}")
                 target = (html_path.parent / ref).resolve()
                 self.assertTrue(target.exists(), msg=f"Broken relative link {ref} in {html_path}")
 
             # Verify affiliate outbound links carry rel="sponsored noopener noreferrer"
             for anchor in re.findall(r'<a\b[^>]*href="https?://[^"]+"[^>]*>', content):
                 self.assertIn('rel="sponsored noopener noreferrer"', anchor, msg=f"Missing sponsored rel on {anchor}")
+
+        index_html = (dist / "index.html").read_text(encoding="utf-8")
+        for expected_url in (
+            "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+            "https://apify.com/devpulse_labs/rd-topic-radar-mcp",
+            "https://apify.com/devpulse_labs/global-tender-radar-mcp",
+            "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp",
+            "https://allengoldon.github.io/jp-de-freelance-tools/",
+        ):
+            self.assertIn(expected_url, index_html)
 
         sitemap_txt = (dist / "sitemap.xml").read_text(encoding="utf-8")
         for suite in catalog["suites"]:

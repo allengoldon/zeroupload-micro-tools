@@ -2,7 +2,7 @@
 
 ## Phase 1: High-Commission Developer & Privacy Affiliates (20%–30% Recurring)
 
-Before publishing or right after deploying your live URL, replace `YOUR_REF_CODE` placeholders in `config/catalog.json` (`affiliates[]`) and rebuild with `python3 -B scripts/build_site.py`:
+Before publishing or right after deploying your live URL, configure your product or affiliate links in `config/catalog.json` (`affiliates[]`) and rebuild with `python3 -B scripts/build_site.py`:
 
 1. **DigitalOcean Affiliate / Partner** (25% / $200 credit referral) → attach to `cron`, `regex`, `json` suites.
 2. **1Password Developer / Proton Partner** (25%–30% recurring) → attach to `units` (JWT), `pdf`, `image` suites.

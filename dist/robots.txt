@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zeroupload-tools.pages.dev/sitemap.xml
+Sitemap: https://allengoldon.github.io/zeroupload-micro-tools/sitemap.xml
