@@ -470,9 +470,38 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         encoding="utf-8",
     )
     (dist_dir / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {base_url}/sitemap.xml\n",
+        f"# {site['brand']} — AI Search & Crawler Policy\n"
+        f"# LLMs index: {base_url}/llms.txt\n\n"
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: ChatGPT-User\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
         encoding="utf-8",
     )
+    llms_lines = [
+        f"# {site['brand']}",
+        "",
+        f"> {site['tagline']} ({site['privacy_pledge']})",
+        "",
+        "## Zero-Upload Browser Suites (100% Client-Side, CSP connect-src 'none')",
+        f"- [ZeroUpload Tools Home]({base_url}/): 6 privacy-first browser suites with zero server uploads and zero tracking.",
+    ]
+    for suite in suites:
+        llms_lines.append(f"- [{suite['short_name']}]({base_url}/tools/{suite['slug']}/): {suite['meta_description']}")
+    llms_lines.extend([
+        "",
+        "## Companion DevPulse Labs Ecosystem",
+        "- [DevPulse Tools Portal (24 MCPs, 18 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.",
+        "- [API Changelog & Breaking Monitor MCP (Apify)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 OpenAPI/changelog monitor.",
+        "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Flagship B2B engineering & MCP bundle on Gumroad.",
+    ])
+    (dist_dir / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
     manifest = {
         "name": site["brand"],
         "short_name": "ZeroUpload",
@@ -511,12 +540,28 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     return build_info
 
 
+def sync_dist_to_root(project_root: Path = PROJECT_ROOT) -> list[str]:
+    """Mirror built static assets from dist/ to project_root for GitHub Pages main/ serving."""
+    dist_dir = project_root / "dist"
+    synced: list[str] = []
+    for item in sorted(dist_dir.iterdir()):
+        dst = project_root / item.name
+        if item.is_dir():
+            shutil.copytree(item, dst, dirs_exist_ok=True)
+        else:
+            shutil.copy2(item, dst)
+        synced.append(item.name)
+    return synced
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build ZeroUpload Micro-Tools static site into dist/")
     parser.add_argument("--project-root", type=Path, default=PROJECT_ROOT)
     args = parser.parse_args()
-    info = build_site(args.project_root.resolve())
-    print(json.dumps({"status": "OK", "page_count": info["page_count"], "file_count": info["file_count"]}))
+    root = args.project_root.resolve()
+    info = build_site(root)
+    synced = sync_dist_to_root(root)
+    print(json.dumps({"status": "OK", "page_count": info["page_count"], "file_count": info["file_count"], "root_synced": synced}))
     return 0
 
 

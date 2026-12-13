@@ -1,4 +1,31 @@
+# ZeroUpload Tools — AI Search & Crawler Policy
+# LLMs index: https://allengoldon.github.io/zeroupload-micro-tools/llms.txt
+
 User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://allengoldon.github.io/zeroupload-micro-tools/sitemap.xml

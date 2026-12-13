@@ -1,8 +1,8 @@
 {
   "brand": "ZeroUpload Tools",
-  "built_at_utc": "2026-12-07T07:29:04+00:00",
+  "built_at_utc": "2026-12-13T03:56:28+00:00",
   "page_count": 11,
-  "file_count": 20,
+  "file_count": 21,
   "files": {
     ".nojekyll": {
       "bytes": 0,
@@ -44,21 +44,25 @@
       "bytes": 12428,
       "sha256": "f3d9da88dd38bfe038605ac12d2af617cbf544d21a9873bfc0eeef373756ff41"
     },
+    "llms.txt": {
+      "bytes": 2538,
+      "sha256": "cd2633e4842a3196316802bc2c5d98c3902cf116d44713460ad7d3689160a4e8"
+    },
     "manifest.webmanifest": {
       "bytes": 267,
       "sha256": "f015b4662e3f0abac739e7ab4c13c89d26bde7d6d168f33cc1cba122213f8e56"
     },
     "privacy/index.html": {
       "bytes": 4237,
-      "sha256": "d7b9a8de371fbeefdaf8c9635c0148e873f945e6f43456c97247b1b9529bd142"
+      "sha256": "58f1430e67f27aad131b0c9332315ec87a18c40cb1a708ab7bf42643c6b8d8c6"
     },
     "robots.txt": {
-      "bytes": 98,
-      "sha256": "dc59b79efa5b2b5d02061a66a1d84b3c0d4de81b6331efabb6e808602f657c11"
+      "bytes": 503,
+      "sha256": "d14ba7ab4af393d92bd01cbcdcfd571271181b270d5ea6611461b066971fde8a"
     },
     "sitemap.xml": {
       "bytes": 1628,
-      "sha256": "d38595c4e330446dc65acdaa2403c9c7751b107d242dcceb2572f2a7d0b044bc"
+      "sha256": "1b07aa37db51aa6c780b73257f12a56f6087fd9f0e68bef4616261cf5759e6eb"
     },
     "tools/cron-expression-builder/index.html": {
       "bytes": 9490,
