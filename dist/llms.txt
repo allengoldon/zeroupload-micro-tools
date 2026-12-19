@@ -12,6 +12,6 @@
 - [Units, JWT & Time Suite](https://allengoldon.github.io/zeroupload-micro-tools/tools/dev-units-jwt-timestamp/): Convert decimal vs binary storage units (GB vs GiB), Unix timestamps, UTF-8 Base64, SHA-256 hashes, UUID v4, and decode JWT payloads safely offline.
 
 ## Companion DevPulse Labs Ecosystem
-- [DevPulse Tools Portal (24 MCPs, 18 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.
+- [DevPulse Tools Portal (24 MCPs, 23 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.
 - [API Changelog & Breaking Monitor MCP (Apify)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 OpenAPI/changelog monitor.
 - [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Flagship B2B engineering & MCP bundle on Gumroad.

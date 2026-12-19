@@ -93,6 +93,17 @@ def render_layout(
 
   <main class="container">
     {body_html}
+    <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
+      <span class="dp-wl-kicker">100% Local Chrome Extensions &amp; B2B Kits</span>
+      <h2 class="dp-wl-title">Need Offline CSV Invoice Auditing, Table Clipping, or White-Label B2B Kits?</h2>
+      <p class="dp-wl-desc">Install our zero-telemetry Chrome Web Store extensions or preview 5 printable white-label B2B compliance and engineering dossiers generated offline.</p>
+      <div class="dp-wl-actions">
+        <a class="dp-wl-btn dp-wl-btn-primary" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live DevSecOps Dossier</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Local CSV Auditor Pro ($29 / $79)</a>
+        <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -497,7 +508,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     llms_lines.extend([
         "",
         "## Companion DevPulse Labs Ecosystem",
-        "- [DevPulse Tools Portal (24 MCPs, 18 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.",
+        "- [DevPulse Tools Portal (24 MCPs, 23 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.",
         "- [API Changelog & Breaking Monitor MCP (Apify)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 OpenAPI/changelog monitor.",
         "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Flagship B2B engineering & MCP bundle on Gumroad.",
     ])
