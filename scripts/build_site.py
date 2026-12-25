@@ -65,6 +65,7 @@ def render_layout(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="{esc(robots_content)}">
@@ -96,11 +97,14 @@ def render_layout(
     <section class="dp-wl-banner" aria-label="White-Label Deliverable Preview and Upgrade">
       <span class="dp-wl-kicker">100% Local Chrome Extensions &amp; B2B Kits</span>
       <h2 class="dp-wl-title">Need Offline CSV Invoice Auditing, Table Clipping, or White-Label B2B Kits?</h2>
-      <p class="dp-wl-desc">Install our zero-telemetry Chrome Web Store extensions or preview 5 printable white-label B2B compliance and engineering dossiers generated offline.</p>
+      <p class="dp-wl-desc">Install our zero-telemetry Chrome Web Store extensions, test our zero-upload interactive sandboxes, or preview 5 printable white-label B2B compliance and engineering dossiers generated offline.</p>
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff" target="_blank" rel="sponsored noopener noreferrer">Free Chrome CSV &amp; Invoice Auditor</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="sponsored noopener noreferrer">CSV Invoice Sandbox</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="sponsored noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
         <a class="dp-wl-btn" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="sponsored noopener noreferrer">Preview Live DevSecOps Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">Local CSV Auditor Pro ($29 / $79)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="sponsored noopener noreferrer">All 8 Technical Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -157,6 +161,39 @@ def render_affiliates_section(site: dict[str, Any], affiliates: list[dict[str, A
 </section>"""
 
 
+def render_result_compare_strip() -> str:
+    return """<aside class="dp-compare-strip" aria-label="Free Zero-Upload Browser Tool vs Pro Extensions and B2B Kits">
+  <div class="dp-compare-head">
+    <span class="dp-compare-kicker">Free Local Utility vs. Pro Offline Extensions &amp; Commercial Toolkits</span>
+    <span class="dp-compare-anchor">One-time license · Zero subscriptions · All-Access Bundle $99 Solo / $149 Agency</span>
+  </div>
+  <div class="dp-compare-grid">
+    <div class="dp-compare-col">
+      <h3>Free Browser Suite ($0 · Right Here)</h3>
+      <p>Instant single-file JSON/CSV diff, Cron, Regex, EXIF strip, PDF 1.4, and JWT decoding strictly in browser memory (<code>connect-src 'none'</code>).</p>
+    </div>
+    <div class="dp-compare-col dp-compare-col-pro">
+      <h3>Local CSV Auditor Pro ($29 / $79) &amp; Table Clipper Pro ($19 / $49)</h3>
+      <p>Multi-sheet bank/payout reconciliation, formula-injection firewall, Chrome MV3 side-panel batch exports, and white-label PDF compliance dossiers.</p>
+    </div>
+  </div>
+  <div class="dp-compare-actions">
+    <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="sponsored noopener noreferrer">Preview White-Label Dossier</a>
+    <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="sponsored noopener noreferrer">CSV Auditor Pro ($29 / $79)</a>
+    <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/web-table-docs-clipper-pro" target="_blank" rel="sponsored noopener noreferrer">Table Clipper Pro ($19 / $49)</a>
+    <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+  </div>
+  <div class="dp-compare-guides">
+    <strong>Interactive Sandboxes &amp; Technical Guides:</strong>
+    <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="sponsored noopener noreferrer">CSV Invoice Auditor Sandbox</a> ·
+    <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="sponsored noopener noreferrer">Dockerfile &amp; KEV SLA Sandbox</a> ·
+    <a href="https://allengoldon.github.io/guides/local-csv-invoice-reconciliation-zero-upload-guide.html" target="_blank" rel="sponsored noopener noreferrer">Zero-Upload CSV Reconciliation Guide</a> ·
+    <a href="https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html" target="_blank" rel="sponsored noopener noreferrer">CISA KEV &amp; SOC 2 Playbook</a> ·
+    <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="sponsored noopener noreferrer">All 8 Technical Playbooks →</a>
+  </div>
+</aside>"""
+
+
 def render_ad_slot(site: dict[str, Any], slot_name: str) -> str:
     pub_id = str(site.get("adsense_publisher_id") or "").strip()
     cls = "ad-slot" if pub_id else "ad-slot hidden-unconfigured"
@@ -210,13 +247,47 @@ def build_hub_page(catalog: dict[str, Any]) -> str:
         for s in suites
     )
 
-    schema_hub = render_json_ld({
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": site["brand"],
-        "url": site["base_url"],
-        "description": site["tagline"],
-    })
+    schema_hub = "\n  ".join([
+        render_json_ld({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": site["brand"],
+            "url": site["base_url"],
+            "description": site["tagline"],
+        }),
+        render_json_ld({
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": f'{site["brand"]} — Privacy-First Browser Micro-Tools',
+            "url": site["base_url"],
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any (Web Browser)",
+            "description": site["tagline"],
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        }),
+        render_json_ld({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Are uploaded JSON payloads, JWT tokens, images, or PDFs ever transmitted to a server?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. ZeroUpload Tools executes entirely in local browser memory with Content-Security-Policy connect-src 'none', blocking outbound fetch, XHR, and WebSocket transfers.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which six offline utilities are included in ZeroUpload Tools?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "JSON/CSV formatter & diff, 5-field POSIX Cron builder, ECMAScript Regex tester & extractor, Canvas Image & EXIF stripper, pure-JS PDF 1.4 toolkit, and Units/JWT/Base64/SHA-256 decoder.",
+                    },
+                },
+            ],
+        }),
+    ])
 
     body = f"""
 <section class="hero">
@@ -235,6 +306,7 @@ def build_hub_page(catalog: dict[str, Any]) -> str:
   <div data-suite-mount="{esc(suites[0]["id"])}"></div>
 </section>
 
+{render_result_compare_strip()}
 {render_ad_slot(site, "hub-mid")}
 
 <section class="card">
@@ -273,7 +345,7 @@ def build_suite_page(catalog: dict[str, Any], suite: dict[str, Any]) -> str:
 
     app_ld = {
         "@context": "https://schema.org",
-        "@type": "WebApplication",
+        "@type": "SoftwareApplication",
         "name": suite["title"],
         "url": f"{base_url}{canonical_path}",
         "applicationCategory": "DeveloperApplication",
@@ -313,6 +385,7 @@ def build_suite_page(catalog: dict[str, Any], suite: dict[str, Any]) -> str:
 
 <section data-suite-mount="{esc(suite["id"])}" aria-label="{esc(suite["short_name"])} interactive workbench"></section>
 
+{render_result_compare_strip()}
 {render_ad_slot(site, f"tool-{suite['id']}")}
 {render_reference_and_faq(suite)}
 {render_affiliates_section(site, affiliates, suite["id"])}
@@ -507,10 +580,19 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         llms_lines.append(f"- [{suite['short_name']}]({base_url}/tools/{suite['slug']}/): {suite['meta_description']}")
     llms_lines.extend([
         "",
+        "## Interactive Zero-Upload Sandboxes, Previews & Playbooks",
+        "- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload duplicate, formula-injection, and bank reconciliation browser sandbox.",
+        "- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.",
+        "- [Live White-Label DevSecOps Compliance Dossier Preview](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html): Interactive Print-to-PDF white-label B2B report preview.",
+        "- [Zero-Upload CSV Invoice Reconciliation Guide](https://allengoldon.github.io/guides/local-csv-invoice-reconciliation-zero-upload-guide.html): Practical guide to offline invoice auditing and spreadsheet formula-injection defense.",
+        "- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, FinOps, GEO, MCP, and E-Invoice engineering playbooks.",
+        "",
         "## Companion DevPulse Labs Ecosystem",
         "- [DevPulse Tools Portal (24 MCPs, 23 Live Apify, 13 Gumroad Kits, 16 Sites)](https://allengoldon.github.io/devpulse-tools/): Full catalog and llms.txt index.",
+        "- [Local CSV & Invoice Instant Auditor Pro ($29 Pro / $79 Team)](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro): Offline CSV & bank payout reconciliation Pro kit.",
+        "- [Web Table & Docs Clipper Pro ($19 Personal / $49 Team)](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro): Offline Chrome MV3 HTML table & docs exporter (EN/JA/DE).",
         "- [API Changelog & Breaking Monitor MCP (Apify)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): Hosted MCP & 24/7 OpenAPI/changelog monitor.",
-        "- [DevPulse All-Access B2B & MCP Bundle ($99/$149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Flagship B2B engineering & MCP bundle on Gumroad.",
+        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Flagship B2B engineering & MCP bundle on Gumroad.",
     ])
     (dist_dir / "llms.txt").write_text("\n".join(llms_lines) + "\n", encoding="utf-8")
     manifest = {

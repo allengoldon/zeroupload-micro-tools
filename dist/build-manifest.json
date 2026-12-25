@@ -1,6 +1,6 @@
 {
   "brand": "ZeroUpload Tools",
-  "built_at_utc": "2026-12-19T02:34:13+00:00",
+  "built_at_utc": "2026-12-25T05:36:29+00:00",
   "page_count": 11,
   "file_count": 21,
   "files": {
@@ -9,16 +9,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "404.html": {
-      "bytes": 4299,
-      "sha256": "309d408238b4d3b9740159f9e8156a8b8d916cca2e4cbfa186f02d6a37977a98"
+      "bytes": 5124,
+      "sha256": "33e469ed35475e0a4b88dd86c175339d727dc55b224927c6d7b0382fba978d3e"
     },
     "_headers": {
       "bytes": 466,
       "sha256": "853296b783a757b6a2863f4babf9eb26b33537683018613987ad7e679ec798b0"
     },
     "about/index.html": {
-      "bytes": 4534,
-      "sha256": "93f5e96453a6ea1a9bd04512f083dffef8686f7fb4bb892536eb021024ef3329"
+      "bytes": 5359,
+      "sha256": "019ae230a9676cc7024df221d547c119aa4af4c97556fc81141321de7539d06a"
     },
     "assets/app.js": {
       "bytes": 2841,
@@ -29,32 +29,32 @@
       "sha256": "d0415451c9ac1859f2887129eb8d61d13cbcceda66b1b41c893bfee256c47451"
     },
     "assets/styles.css": {
-      "bytes": 8753,
-      "sha256": "8c43a2d4f68ee4b507ac7f9e63687e4a2a0e41f4afec2fe1bcb4a2706b128248"
+      "bytes": 11242,
+      "sha256": "c102024d18194f9587b0d122a7d684e411e258bc595c9b5e1bd5489c24f1ad29"
     },
     "assets/tools-core.js": {
       "bytes": 39379,
       "sha256": "4266ba7fbf3774fca2efd74115f70026843cc7fa59b497a271cf625ff5caeb13"
     },
     "contact/index.html": {
-      "bytes": 4354,
-      "sha256": "09e5d9cf7bb9123dd0a793e4f13eaae552721555fd52873ed00e6141311e4be7"
+      "bytes": 5179,
+      "sha256": "1b2c1d97ed8984ae38b7f1e0c542782f8f4e60ffc0251878db3d42ec5ec002df"
     },
     "index.html": {
-      "bytes": 13742,
-      "sha256": "6812d997f4d8321d0e84f3ec5543fe120c1a371708fdd901bb10a658be9a4b8f"
+      "bytes": 18598,
+      "sha256": "6cd458cf9da3692e810a6c5ff1c308aa53408ae60d651133d324c9f0b3847f28"
     },
     "llms.txt": {
-      "bytes": 2538,
-      "sha256": "c29a51ff0e51b5afbe77873d9beb827679753c30bfc7e109fcd1d466af86cbd3"
+      "bytes": 3973,
+      "sha256": "24663b2b7029ac471b07a9704c2baa8b5c1ecf048974f3456ac088dc4344837e"
     },
     "manifest.webmanifest": {
       "bytes": 267,
       "sha256": "f015b4662e3f0abac739e7ab4c13c89d26bde7d6d168f33cc1cba122213f8e56"
     },
     "privacy/index.html": {
-      "bytes": 5551,
-      "sha256": "85db7f68ae6b02a0b9f2deb83cad65198abec63a89614caf11db8685e22564b9"
+      "bytes": 6376,
+      "sha256": "e2a7db51e384f88c2d322a9500b08f32e2b104315da9fae826cb681fc8e501e5"
     },
     "robots.txt": {
       "bytes": 503,
@@ -62,31 +62,31 @@
     },
     "sitemap.xml": {
       "bytes": 1628,
-      "sha256": "83a712cf3c8b3dab8225304b78b32c6ad077eb6d75abe6b788c16de60da9f8db"
+      "sha256": "e6877df0ba753759c86072b807e65c219c062af29663445da81941ef18ccba01"
     },
     "tools/cron-expression-builder/index.html": {
-      "bytes": 10804,
-      "sha256": "372d55847d5c82aa647425812c15210062b125411fb3f1a0633dc75f32fd984b"
+      "bytes": 14442,
+      "sha256": "9957dd6793387b772004b74135c5aadc14f91df035475239a5a988d6e1a833db"
     },
     "tools/dev-units-jwt-timestamp/index.html": {
-      "bytes": 12220,
-      "sha256": "d292a3789265da16b2499704c0ecb9f190df2ccf3d759a543a307c7ee3cb0e5a"
+      "bytes": 15858,
+      "sha256": "c079186c7079b541238998e2b4b3772a8e4d19436f393592fc9832e1eca78b8e"
     },
     "tools/image-compressor-exif-stripper/index.html": {
-      "bytes": 10691,
-      "sha256": "5c25c918f6e2dc8b94197f0ac6255fdb95aee634acd1d85b2c802cce5d4a0d14"
+      "bytes": 14329,
+      "sha256": "c04b5f48fb507c15eb07a9093fe49637ed1f2df71ca56c52033e58a4ceacc0e1"
     },
     "tools/json-formatter-diff-csv/index.html": {
-      "bytes": 12254,
-      "sha256": "273988689f9f173c09d463beb2659fe59542450572e34320b9d4b5191c64f5ba"
+      "bytes": 15892,
+      "sha256": "e958123e4668693ba756939ef708ac5e6cf4f74495dbbc0989b9352bbc84d86e"
     },
     "tools/regex-tester-extractor/index.html": {
-      "bytes": 11414,
-      "sha256": "0046b44a9e3989593e413812c4ff19c4eff8e0b28505c00aac94f4e81e872048"
+      "bytes": 15052,
+      "sha256": "2e07c80515938a0a444b5baf1bedd7bcbdbe45a617102360ed940f1ad11d87cf"
     },
     "tools/zero-upload-pdf-toolkit/index.html": {
-      "bytes": 10864,
-      "sha256": "d336110ad9d1a4f262f18109d200f9145f67ad32e368830b1833eb8b14aeaa35"
+      "bytes": 14502,
+      "sha256": "61c8227317745d644af4bb01c54902dcddc5d62510193891616797ea534902d6"
     }
   }
 }
